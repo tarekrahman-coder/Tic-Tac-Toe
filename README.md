@@ -17,4 +17,5 @@ Technologies:
 How to Run:
 
 gcc tic-tac-toe.c -o tic-tac-toe
+
 ./tic-tac-toe
